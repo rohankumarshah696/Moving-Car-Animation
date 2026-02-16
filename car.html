@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="car.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Moving Car</title>
+</head>
+<body class="overflow-hidden">
+    <div class="cloud">
+        <img src="background.jpg" alt="cloud" class="w-full h-130 object-cover absolute sm:h-150">
+    </div>
+    <div class="tree">
+        <img src="trees.png" alt="Trees" class="lg:object-cover w-full absolute top-30 h-100 sm:h-120 sm:top-40">
+    <div class="car" >
+        <img src="car_body.png" alt="car" class="carbody absolute h-15 left-20 top-106 sm:top-141 sm:h-20">
+        <div class="wheels">
+            <img src="car_wheel_left.png" alt="" class="absolute top-111.5 h-10 left-26 sm:left-28 sm:top-148 sm:h-14 wheel" id="wheel-left">
+            <img src="car_wheel_right.png" alt="" class="absolute top-111.5 h-10 left-53 sm:left-64 sm:top-148 sm:h-14  wheel" id="wheel-right">
+        </div>
+    </div>
+    </div>
+    <div class="track flex">
+        <img src="track.png" alt="" class="trackroad object-cover w-2000 mt-120 sm:mt-160 sm:top-160">
+        <img src="track.png" alt="" class="trackroad object-cover w-2000 mt-120 sm:mt-160 sm:top-160">
+    </div>
+    <script src="car.js"></script>
+</body>
+</html>
